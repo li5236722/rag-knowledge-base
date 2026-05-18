@@ -128,7 +128,7 @@ with st.sidebar:
 # ==================== 主区域:问答 ====================
 
 st.title("📚 企业知识库智能问答")
-st.caption("基于 Grok-2 + BGE 中文向量 + ChromaDB + 混合检索(向量 + BM25)")
+st.caption("基于 DeepSeek + BGE 中文向量 + ChromaDB + 混合检索(向量 + BM25)")
 
 # 会话状态
 if "messages" not in st.session_state:
